@@ -20,8 +20,8 @@
         <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
         <dcterms:creator rdf:resource="https://orcid.org/0000-0002-4505-4593"/>
         <dcterms:created>2025-05-08</dcterms:created>
-        <dcterms:modified>2025-09-03</dcterms:modified>
-        <dcterms:hasVersion>0.1.0</dcterms:hasVersion>
+        <dcterms:modified>2025-09-14</dcterms:modified>
+        <dcterms:hasVersion>0.1.1</dcterms:hasVersion>
         <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/go"/>
         <!--<dcterms:issued>2025-XX-XX</dcterms:issued>-->
         <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
@@ -33,7 +33,7 @@
             This module integrates selected concepts from the GO-Plus ontology into the Meta Mesh Ontology.
             It supports reasoning-compatible classification while preserving original semantic context.
         </rdfs:comment>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1.0</owl:versionInfo>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1.1</owl:versionInfo>
         <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
     </owl:Ontology>
 
@@ -48,8 +48,8 @@
         <rdfs:label>Gene Ontology Integration Module</rdfs:label>
         <mmo:hasDomain>molecular and cellular biological processes</mmo:hasDomain>
         <mmo:isBFOCompliant xsd:datatype="xsd:boolean">true</mmo:isBFOCompliant>
-        <mmo:scope>specific</mmo:scope>
-        <mmo:useCase>Integration of GO concepts into the MMO</mmo:useCase>
+        <mmo:hasScope>specific</mmo:hasScope>
+        <mmo:hasUseCase>Integration of GO concepts into the MMO</mmo:hasUseCase>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0006584"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0006836"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0045665"/>
@@ -65,7 +65,7 @@
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0006576"/>
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0009712"/>
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0008152"/>
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalProcess"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006584"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
         <mmo:hasSource>GO</mmo:hasSource>
@@ -80,7 +80,7 @@
         <rdfs:label>neurotransmitter transport</rdfs:label>
         <rdfs:comment>The directed movement of neurotransmitters by means of cellular transport mechanisms.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0006810"/>
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalProcess"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006836"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
         <mmo:hasSource>GO</mmo:hasSource>
@@ -97,7 +97,7 @@
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0045664"/>
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0045596"/>
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0065007"/>
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalProcess"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0045665"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
         <mmo:hasSource>GO</mmo:hasSource>
@@ -112,7 +112,7 @@
         <rdfs:label>response to stress</rdfs:label>
         <rdfs:comment>Any process that results in a change in state or activity of a cell or an organism as a result of a stress stimulus.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0050896"/>    
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalProcess"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006950"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
         <mmo:hasSource>GO</mmo:hasSource>
@@ -128,7 +128,7 @@
         <rdfs:comment>Any process that modulates the frequency, rate or extent of calcium ion levels in the cytosol.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0006874"/>   
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0055074"/>    
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/NaturalProcess"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0051480"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
         <mmo:hasSource>GO</mmo:hasSource>
