@@ -8,23 +8,26 @@
     xmlns:foaf="http://xmlns.com/foaf/0.1/"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-    xmlns:obo="http://purl.obolibrary.org/obo/"
     xmlns:mmo="http://purl.org/mit/mmo#">
 
     <!-- Metadata block describing the GO ontology module and its publication details. -->    
     <!-- Contains versioning, licensing, authorship and rights declarations. -->
     <owl:Ontology rdf:about="http://purl.org/mit/mmo/modules/go">
-        <obo:IAO_0000115 rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
         <dc:title>GO Ontology Module for Meta Mesh Ontology</dc:title>
+        <dc:description xml:lang="en">
+            This module integrates selected concepts from the GO-Plus ontology into the Meta Mesh Ontology.
+            It supports reasoning-compatible classification while preserving original semantic context.
+        </dc:description>
+        <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:title>GO Ontology Module for Meta Mesh Ontology</dcterms:title>
         <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
         <dcterms:creator rdf:resource="https://orcid.org/0000-0002-4505-4593"/>
         <dcterms:created>2025-05-08</dcterms:created>
-        <dcterms:modified>2025-10-09</dcterms:modified>
-        <dcterms:hasVersion>0.1.2</dcterms:hasVersion>
+        <dcterms:modified>2025-10-30</dcterms:modified>
+        <dcterms:hasVersion>1.0.0</dcterms:hasVersion>
         <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/go"/>
-        <!--<dcterms:issued>2025-XX-XX</dcterms:issued>-->
-        <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
+        <dcterms:issued>2025-10-30</dcterms:issued>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:publisher>Dr. Rogério Blitz</dcterms:publisher>
         <dcterms:rights>This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</dcterms:rights>
         <dcterms:rightsHolder>Dr. Rogério Blitz</dcterms:rightsHolder>
@@ -33,7 +36,7 @@
             This module integrates selected concepts from the GO-Plus ontology into the Meta Mesh Ontology.
             It supports reasoning-compatible classification while preserving original semantic context.
         </rdfs:comment>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.2</owl:versionInfo>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0</owl:versionInfo>
         <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
     </owl:Ontology>
 
@@ -41,13 +44,15 @@
     <foaf:Person rdf:about="https://orcid.org/0000-0002-4505-4593">
         <foaf:name>Dr. Rogério Blitz</foaf:name>
     </foaf:Person>
+    <rdf:Description rdf:about="https://orcid.org/0000-0002-4505-4593">
+        <rdfs:label xml:lang="en">Dr. Rogério Blitz</rdfs:label>
+        <rdfs:comment xml:lang="en">Ontology creator identified via ORCID.</rdfs:comment>
+    </rdf:Description>
 
     <!-- Declares the GO integration as a formal MMO ontology module. -->
     <!-- Enables modular reuse and refinement of biological process concepts. -->
-    <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/go">
+    <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/go#Module">
         <rdfs:label>Gene Ontology Integration Module</rdfs:label>
-        <mmo:hasDomain>molecular and cellular biological processes</mmo:hasDomain>
-        <mmo:isBFOCompliant xsd:datatype="xsd:boolean">true</mmo:isBFOCompliant>
         <mmo:hasScope>specific</mmo:hasScope>
         <mmo:hasUseCase>Integration of GO concepts into the MMO</mmo:hasUseCase>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0006584"/>
@@ -56,6 +61,9 @@
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0006950"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0051480"/>
     </mmo:OntologyModule>
+    <rdf:Description rdf:about="http://purl.org/mit/mmo/modules/go#Module">
+        <mmo:isBFOCompliant>true</mmo:isBFOCompliant>
+    </rdf:Description>
 
     <!-- Involves chemical reactions and pathways of catecholamines -->
     <!-- such as dopamine or epinephrine. -->
@@ -67,10 +75,9 @@
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0008152"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006584"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
         <mmo:hasSource>GO</mmo:hasSource>
         <dcterms:source>GO Concept GO:0006584</dcterms:source>
-        <owl:equivalentClass rdf:resource="obo:GO_0006584"/>
         <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0006584"/>
     </owl:Class>
 
@@ -82,10 +89,9 @@
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0006810"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006836"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
         <mmo:hasSource>GO</mmo:hasSource>
         <dcterms:source>GO Concept GO:0006836</dcterms:source>
-        <owl:equivalentClass rdf:resource="obo:GO_0006836"/>
         <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0006836"/>
     </owl:Class>
 
@@ -99,10 +105,9 @@
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0065007"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0045665"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
         <mmo:hasSource>GO</mmo:hasSource>
         <dcterms:source>GO Concept GO:0045665</dcterms:source>
-        <owl:equivalentClass rdf:resource="obo:GO_0045665"/>
         <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0045665"/>
     </owl:Class>
 
@@ -114,10 +119,9 @@
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0050896"/>    
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006950"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
         <mmo:hasSource>GO</mmo:hasSource>
         <dcterms:source>GO Concept GO:0006950</dcterms:source>
-        <owl:equivalentClass rdf:resource="obo:GO_0006950"/>
         <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0006950"/>
     </owl:Class>
 
@@ -130,10 +134,9 @@
         <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0055074"/>    
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0051480"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
         <mmo:hasSource>GO</mmo:hasSource>
         <dcterms:source>GO Concept GO:0051480</dcterms:source>
-        <owl:equivalentClass rdf:resource="obo:GO_0051480"/>
         <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0051480"/>
     </owl:Class>
 

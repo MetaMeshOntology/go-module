@@ -1,0 +1,114 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+@prefix mmo: <http://purl.org/mit/mmo#> .
+
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://purl.org/mit/mmo/modules/go> a owl:Ontology ;
+    rdfs:label "GO Ontology Module" ;
+ dc:description "This module integrates selected concepts from the GO-Plus ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context."@en ;
+ dc:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dc:title "GO Ontology Module for Meta Mesh Ontology" ;
+ dcterms:contributor "Dr. Rogério Blitz" ;
+ dcterms:created "2025-05-08" ;
+ dcterms:creator <https://orcid.org/0000-0002-4505-4593> ;
+ dcterms:hasVersion "1.0.0" ;
+ dcterms:isVersionOf <http://purl.org/mit/mmo/modules/go> ;
+ dcterms:issued "2025-10-30" ;
+ dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dcterms:modified "2025-10-30" ;
+ dcterms:publisher "Dr. Rogério Blitz" ;
+ dcterms:rights "This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)." ;
+ dcterms:rightsHolder "Dr. Rogério Blitz" ;
+ dcterms:title "GO Ontology Module for Meta Mesh Ontology" ;
+    rdfs:comment "This module integrates selected concepts from the GO-Plus ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context." ;
+    owl:versionInfo "1.0.0"^^xsd:string ;
+    skos:changeNote <https://www.w3.org/2009/08/skos-reference/skos.html> .
+
+<http://purl.org/mit/mmo/modules/go#GO_0006584> a owl:Class ;
+    rdfs:label "catecholamine metabolic process" ;
+ dcterms:source "GO Concept GO:0006584" ;
+    mmo:hasExternalParent obo:GO_0006576 ,
+    obo:GO_0008152 ,
+    obo:GO_0009712 ;
+    mmo:hasSource "GO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#NaturalProcess> ;
+    mmo:isMappedTo obo:GO_0006584 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/go#Module> ;
+    rdfs:comment "Series of chemical reactions and pathways involving catecholamines , including synthesis and degradation." ;
+    skos:exactMatch obo:GO_0006584 .
+
+<http://purl.org/mit/mmo/modules/go#GO_0006836> a owl:Class ;
+    rdfs:label "neurotransmitter transport" ;
+ dcterms:source "GO Concept GO:0006836" ;
+    mmo:hasExternalParent obo:GO_0006810 ;
+    mmo:hasSource "GO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#NaturalProcess> ;
+    mmo:isMappedTo obo:GO_0006836 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/go#Module> ;
+    rdfs:comment "The directed movement of neurotransmitters by means of cellular transport mechanisms." ;
+    skos:exactMatch obo:GO_0006836 .
+
+<http://purl.org/mit/mmo/modules/go#GO_0006950> a owl:Class ;
+    rdfs:label "response to stress" ;
+ dcterms:source "GO Concept GO:0006950" ;
+    mmo:hasExternalParent obo:GO_0050896 ;
+    mmo:hasSource "GO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#NaturalProcess> ;
+    mmo:isMappedTo obo:GO_0006950 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/go#Module> ;
+    rdfs:comment "Any process that results in a change in state or activity of a cell or an organism as a result of a stress stimulus." ;
+    skos:exactMatch obo:GO_0006950 .
+
+<http://purl.org/mit/mmo/modules/go#GO_0045665> a owl:Class ;
+    rdfs:label "negative regulation of neuron differentiation" ;
+ dcterms:source "GO Concept GO:0045665" ;
+    mmo:hasExternalParent obo:GO_0045596 ,
+    obo:GO_0045664 ,
+    obo:GO_0065007 ;
+    mmo:hasSource "GO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#NaturalProcess> ;
+    mmo:isMappedTo obo:GO_0045665 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/go#Module> ;
+    rdfs:comment "Any process that decreases the frequency , rate or extent of neuron differentiation." ;
+    skos:exactMatch obo:GO_0045665 .
+
+<http://purl.org/mit/mmo/modules/go#GO_0051480> a owl:Class ;
+    rdfs:label "regulation of cytosolic calcium ion concentration" ;
+ dcterms:source "GO Concept GO:0051480" ;
+    mmo:hasExternalParent obo:GO_0006874 ,
+    obo:GO_0055074 ;
+    mmo:hasSource "GO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#NaturalProcess> ;
+    mmo:isMappedTo obo:GO_0051480 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/go#Module> ;
+    rdfs:comment "Any process that modulates the frequency , rate or extent of calcium ion levels in the cytosol." ;
+    skos:exactMatch obo:GO_0051480 .
+
+<https://orcid.org/0000-0002-4505-4593> a foaf:Person ;
+    rdfs:label "Dr. Rogério Blitz"@en ;
+    rdfs:comment "Ontology creator identified via ORCID."@en ;
+ foaf:name "Dr. Rogério Blitz" .
+
+<http://purl.org/mit/mmo/modules/go#Module> a mmo:OntologyModule ;
+    rdfs:label "Gene Ontology Integration Module" ;
+    mmo:definesClass <http://purl.org/mit/mmo/modules/go#GO_0006584> ,
+ <http://purl.org/mit/mmo/modules/go#GO_0006836> ,
+ <http://purl.org/mit/mmo/modules/go#GO_0006950> ,
+ <http://purl.org/mit/mmo/modules/go#GO_0045665> ,
+ <http://purl.org/mit/mmo/modules/go#GO_0051480> ;
+    mmo:hasScope "specific" ;
+    mmo:hasUseCase "Integration of GO concepts into the MMO" ;
+    mmo:isBFOCompliant "true" .
