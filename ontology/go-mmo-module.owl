@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:mmo="http://purl.org/mit/mmo#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <owl:Ontology rdf:about="http://purl.org/mit/mmo/modules/go">
+    <dc:title>GO Ontology Module for Meta Mesh Ontology</dc:title>
+    <dc:description xml:lang="en">This module integrates selected concepts from the GO-Plus ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context.</dc:description>
+    <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title>GO Ontology Module for Meta Mesh Ontology</dcterms:title>
+    <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
+    <dcterms:creator>
+      <foaf:Person rdf:about="https://orcid.org/0000-0002-4505-4593">
+        <foaf:name>Dr. Rogério Blitz</foaf:name>
+        <rdfs:label xml:lang="en">Dr. Rogério Blitz</rdfs:label>
+        <rdfs:comment xml:lang="en">Ontology creator identified via ORCID.</rdfs:comment>
+      </foaf:Person>
+    </dcterms:creator>
+    <dcterms:created>2025-05-08</dcterms:created>
+    <dcterms:modified>2025-10-30</dcterms:modified>
+    <dcterms:hasVersion>1.0.0</dcterms:hasVersion>
+    <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/go"/>
+    <dcterms:issued>2025-10-30</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:publisher>Dr. Rogério Blitz</dcterms:publisher>
+    <dcterms:rights>This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</dcterms:rights>
+    <dcterms:rightsHolder>Dr. Rogério Blitz</dcterms:rightsHolder>
+    <rdfs:label>GO Ontology Module</rdfs:label>
+    <rdfs:comment>This module integrates selected concepts from the GO-Plus ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context.</rdfs:comment>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0</owl:versionInfo>
+    <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
+  </owl:Ontology>
+  <owl:Ontology rdf:about="http://purl.org/mit/mmo/cdf">
+    <dc:title xml:lang="en">Meta Mesh Ontology - Core Domain Framework</dc:title>
+    <dc:description xml:lang="en">Defines the Core Domain Framework (CDF) module of the Meta Mesh Ontology (MMO), which provides top-level domain anchors for integrating heterogeneous knowledge systems.</dc:description>
+    <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </owl:Ontology>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/go#GO_0045665">
+    <rdfs:label>negative regulation of neuron differentiation</rdfs:label>
+    <rdfs:comment>Any process that decreases the frequency, rate or extent of neuron differentiation.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0045664"/>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0045596"/>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0065007"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0045665"/>
+    <mmo:isPartOfModule>
+      <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/go#Module">
+        <rdfs:label>Gene Ontology Integration Module</rdfs:label>
+        <mmo:hasScope>specific</mmo:hasScope>
+        <mmo:hasUseCase>Integration of GO concepts into the MMO</mmo:hasUseCase>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0006584"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0006836"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0045665"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0006950"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/go#GO_0051480"/>
+        <mmo:isBFOCompliant>true</mmo:isBFOCompliant>
+      </mmo:OntologyModule>
+    </mmo:isPartOfModule>
+    <mmo:hasSource>GO</mmo:hasSource>
+    <dcterms:source>GO Concept GO:0045665</dcterms:source>
+    <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0045665"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/go#GO_0006584">
+    <rdfs:label>catecholamine metabolic process</rdfs:label>
+    <rdfs:comment>Series of chemical reactions and pathways involving catecholamines, including synthesis and degradation.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0006576"/>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0009712"/>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0008152"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006584"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
+    <mmo:hasSource>GO</mmo:hasSource>
+    <dcterms:source>GO Concept GO:0006584</dcterms:source>
+    <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0006584"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/go#GO_0006950">
+    <rdfs:label>response to stress</rdfs:label>
+    <rdfs:comment>Any process that results in a change in state or activity of a cell or an organism as a result of a stress stimulus.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0050896"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006950"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
+    <mmo:hasSource>GO</mmo:hasSource>
+    <dcterms:source>GO Concept GO:0006950</dcterms:source>
+    <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0006950"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/go#GO_0051480">
+    <rdfs:label>regulation of cytosolic calcium ion concentration</rdfs:label>
+    <rdfs:comment>Any process that modulates the frequency, rate or extent of calcium ion levels in the cytosol.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0006874"/>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0055074"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0051480"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
+    <mmo:hasSource>GO</mmo:hasSource>
+    <dcterms:source>GO Concept GO:0051480</dcterms:source>
+    <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0051480"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/go#GO_0006836">
+    <rdfs:label>neurotransmitter transport</rdfs:label>
+    <rdfs:comment>The directed movement of neurotransmitters by means of cellular transport mechanisms.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://purl.obolibrary.org/obo/GO_0006810"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#NaturalProcess"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/GO_0006836"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/go#Module"/>
+    <mmo:hasSource>GO</mmo:hasSource>
+    <dcterms:source>GO Concept GO:0006836</dcterms:source>
+    <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/GO_0006836"/>
+  </owl:Class>
+</rdf:RDF>
